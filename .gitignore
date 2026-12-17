@@ -1,0 +1,8 @@
+# PDFs and the notebooks ZIP are release assets, not part of the repository
+preview_downloads/
+# figures written by the notebooks
+notebooks/figures/*
+!notebooks/figures/.gitkeep
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
